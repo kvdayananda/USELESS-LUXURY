@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F4F0E8" />
+  <rect x="40" y="40" width="1120" height="550" stroke="#D9D2C5" stroke-width="2" />
+  <rect x="56" y="56" width="1088" height="518" stroke="#B69A65" stroke-opacity="0.55" stroke-width="1" />
+
+  <!-- Eyebrow -->
+  <text
+    x="104"
+    y="148"
+    fill="#B69A65"
+    font-family="Manrope, system-ui, sans-serif"
+    font-size="18"
+    font-weight="700"
+    letter-spacing="5"
+  >
+    MAISON USELESS™ • PERMANENT ARCHIVE
+  </text>
+
+  <!-- Primary Wordmark -->
+  <text
+    x="104"
+    y="290"
+    fill="#171713"
+    font-family="Manrope, system-ui, sans-serif"
+    font-size="112"
+    font-weight="800"
+    letter-spacing="-2"
+  >
+    USELESS™
+  </text>
+
+  <!-- Tagline -->
+  <text
+    x="104"
+    y="372"
+    fill="#171713"
+    font-family="Manrope, system-ui, sans-serif"
+    font-size="40"
+    font-weight="700"
+  >
+    Nothing Ordinary. Nothing Necessary.
+  </text>
+
+  <!-- Divider -->
+  <line x1="104" y1="428" x2="264" y2="428" stroke="#B69A65" stroke-width="2" />
+
+  <!-- Footer Descriptor -->
+  <text
+    x="104"
+    y="498"
+    fill="#73765B"
+    font-family="Manrope, system-ui, sans-serif"
+    font-size="22"
+    font-weight="700"
+    letter-spacing="3"
+  >
+    BOTTLED SILENCE  •  PREMIUM AIR  •  NOTHING BOX
+  </text>
+
+  <!-- Minimal Monolith Emblem -->
+  <g transform="translate(880, 195)">
+    <polygon points="100,0 190,50 190,150 100,200 10,150 10,50" fill="#171713" stroke="#B69A65" stroke-width="2" />
+    <polyline points="10,50 100,100 190,50" stroke="#B69A65" stroke-width="1.5" />
+    <line x1="100" y1="100" x2="100" y2="200" stroke="#B69A65" stroke-width="1.5" />
+    <circle cx="100" cy="50" r="4" fill="#73765B" />
+  </g>
+</svg>
