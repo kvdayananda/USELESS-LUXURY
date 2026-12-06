@@ -66,9 +66,14 @@ export function Footer() {
         </div>
 
         <div className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-background/15 pt-8 sm:flex-row sm:items-center">
-          <p className="font-sans text-[11px] font-medium uppercase tracking-widest text-background/60">
-            {BRAND_INFO.copyright}
-          </p>
+          <div className="space-y-1.5">
+            <p className="font-sans text-[11px] font-medium uppercase tracking-widest text-background/60">
+              {BRAND_INFO.copyright}
+            </p>
+            <p className="tabular-nums font-sans text-[11px] font-bold uppercase tracking-widest text-brass">
+              Team: {BRAND_INFO.teamName} • Team ID: {BRAND_INFO.teamId}
+            </p>
+          </div>
           <a
             href="#top"
             className="inline-flex items-center gap-2 font-sans text-[11px] font-bold uppercase tracking-widest text-brass transition-colors hover:text-background focus:outline-none focus-visible:ring-2 focus-visible:ring-brass"

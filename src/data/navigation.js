@@ -3,6 +3,8 @@ export const BRAND_INFO = {
   tagline: "Nothing Ordinary. Nothing Necessary.",
   announcement: "THE ART OF BUYING ABSOLUTELY NOTHING.",
   maison: "Maison USELESS™ — Paris • Tokyo • Nowhere",
+  teamName: "UX Legends",
+  teamId: "TEAM-26-0005",
   copyright: `© ${new Date().getFullYear()} USELESS™. All Rights Reserved. All Utility Waived.`,
 };
 
