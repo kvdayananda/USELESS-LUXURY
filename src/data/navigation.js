@@ -5,7 +5,7 @@ export const BRAND_INFO = {
   maison: "Maison USELESS™ — Paris • Tokyo • Nowhere",
   teamName: "UX Legends",
   teamId: "TEAM-26-0005",
-  copyright: `© ${new Date().getFullYear()} USELESS™. All Rights Reserved. All Utility Waived.`,
+  copyright: `© ${new Date().getFullYear()} USELESS™`,
 };
 
 export const NAV_LINKS = [
